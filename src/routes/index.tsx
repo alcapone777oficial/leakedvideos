@@ -1,6 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import profileAsset from "@/assets/profile.webp.asset.json";
-import telegramAsset from "@/assets/telegram.webp.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -16,7 +14,7 @@ function Index() {
   return (
     <div className="min-h-screen bg-black text-white flex flex-col items-center px-4 sm:px-6 pt-10 sm:pt-16 pb-8">
       <img
-        src={profileAsset.url}
+        src="/profile.webp"
         alt="Profile"
         className="w-32 h-32 sm:w-40 sm:h-40 rounded-full object-cover"
         loading="eager"
@@ -40,7 +38,7 @@ function Index() {
         className="mt-8 sm:mt-10 w-full max-w-sm sm:max-w-md flex items-center gap-3 sm:gap-4 rounded-2xl border border-red-500 bg-zinc-950 px-4 sm:px-5 py-3 sm:py-4 shadow-[0_0_25px_rgba(239,68,68,0.35)] hover:shadow-[0_0_35px_rgba(239,68,68,0.6)] transition-shadow"
       >
         <img
-          src={telegramAsset.url}
+          src="/telegram.webp"
           alt="Telegram"
           className="w-10 h-10 sm:w-12 sm:h-12 shrink-0"
           loading="eager"
